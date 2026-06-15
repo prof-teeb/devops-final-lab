@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Final Lab - Muteeb</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --accent-color: #10b981;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 500px;
+            border: 1px solid #334155;
+        }
+        .badge {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        h1 {
+            font-size: 2.2rem;
+            margin: 1.5rem 0 0.5rem 0;
+            color: #fff;
+        }
+        .student-info {
+            background: rgba(37, 99, 235, 0.1);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+        .student-info p {
+            margin: 0.3rem 0;
+            font-size: 1.1rem;
+        }
+        .student-name {
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+        .status-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-color);
+            font-weight: 500;
+            margin-top: 1rem;
+        }
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="badge">CSC 415: DevOps Final Lab</span>
+        <h1>Deployment Success!</h1>
+        
+        <div class="student-info">
+            <p><strong>Student Name:</strong> <span class="student-name">Muteeb</span></p>
+            <p><strong>Course Instructor:</strong> Ms. Razia Qamar</p>
+        </div>
+
+        <p style="color: #94a3b8; font-size: 0.95rem;">
+            This web application has been successfully containerized using Docker and deployed via the AWS Command Line Interface.
+        </p>
+
+        <div class="status-tag">
+            <div class="status-dot"></div>
+            <span>Container Status: Active (Port 8080)</span>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+name: DevOps Final Lab CI-CD Pipeline
+
+# Pipeline trigger hogi har code push par (Paper Requirement)
+on:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  devops-agent-job:
+    name: Agent Job - Docker Build Execution
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Source Code Checkout
+      - name: Step 1 - Source Code Checkout
+        uses: actions/checkout@v4
+
+      # 2. Docker Image Build
+      - name: Step 2 - Docker Image Build
+        run: |
+          docker build -t devops-lab-image:latest .
+
+      # 3. Display Build Success Message
+      - name: Step 3 - Display Success Message
+        run: |
+          echo "===================================================="
+          echo "🎉 SUCCESS: DevOps Lab Pipeline Executed Successfully! 🎉"
+          echo "🚀 Docker Image 'devops-lab-image' built without errors."
+          echo "👤 Student Name: Muteeb"
+          echo "===================================================="
